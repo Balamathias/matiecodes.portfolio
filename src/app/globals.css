@@ -173,6 +173,49 @@ body::before {
   outline-offset: 2px;
 }
 
+/* Form input styles */
+input, textarea {
+  color: var(--foreground) !important;
+  background: rgba(255, 255, 255, 0.05) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+input:focus, textarea:focus {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border-color: rgba(102, 126, 234, 0.5) !important;
+  outline: none !important;
+  box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.2) !important;
+}
+
+input:hover, textarea:hover {
+  background: rgba(255, 255, 255, 0.07) !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+input::placeholder, textarea::placeholder {
+  color: rgba(255, 255, 255, 0.4) !important;
+}
+
+[data-theme="light"] input, [data-theme="light"] textarea {
+  background: rgba(0, 0, 0, 0.05) !important;
+  border: 1px solid rgba(0, 0, 0, 0.1) !important;
+  color: var(--foreground) !important;
+}
+
+[data-theme="light"] input:focus, [data-theme="light"] textarea:focus {
+  background: rgba(0, 0, 0, 0.08) !important;
+  border-color: rgba(102, 126, 234, 0.5) !important;
+}
+
+[data-theme="light"] input:hover, [data-theme="light"] textarea:hover {
+  background: rgba(0, 0, 0, 0.07) !important;
+  border-color: rgba(0, 0, 0, 0.2) !important;
+}
+
+[data-theme="light"] input::placeholder, [data-theme="light"] textarea::placeholder {
+  color: rgba(0, 0, 0, 0.4) !important;
+}
+
 /* Animations */
 @keyframes gradient-shift {
   0%, 100% { background-position: 0% 50%; }

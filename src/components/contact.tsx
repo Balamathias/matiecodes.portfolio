@@ -137,16 +137,17 @@ export function Contact() {
             viewport={{ once: true }}
             className="lg:col-span-2"
           >
-            <div className="gradient-border rounded-3xl p-8">
+            <div className="gradient-border rounded-3xl p-8 relative z-10">
               <h3 className="text-2xl font-bold gradient-text mb-6">Send me a message</h3>
               
-              <form onSubmit={handleSubmit} className="space-y-6">
+              <form onSubmit={handleSubmit} className="space-y-6 relative z-20">
                 <div className="grid sm:grid-cols-2 gap-6">
                   <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5, delay: 0.1 }}
                     viewport={{ once: true }}
+                    className="relative z-30"
                   >
                     <label htmlFor="name" className="block text-sm font-medium text-muted-foreground mb-2">
                       Your Name
@@ -158,9 +159,8 @@ export function Contact() {
                       value={formData.name}
                       onChange={handleChange}
                       required
-                      className="w-full px-4 py-3 glass-card rounded-2xl border-0 focus:ring-2 focus:ring-blue-500/50 transition-all duration-300 placeholder:text-muted-foreground/50 hover:shadow-lg"
+                      className="w-full px-4 py-3 bg-background/80 backdrop-blur-sm border border-border rounded-2xl focus:ring-2 focus:ring-blue-500/50 transition-all duration-300 placeholder:text-muted-foreground/50 hover:shadow-lg focus:outline-none relative z-40"
                       placeholder="John Doe"
-                      style={{ pointerEvents: 'auto', zIndex: 10 }}
                     />
                   </motion.div>
 
@@ -169,6 +169,7 @@ export function Contact() {
                     whileInView={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5, delay: 0.2 }}
                     viewport={{ once: true }}
+                    className="relative z-30"
                   >
                     <label htmlFor="email" className="block text-sm font-medium text-muted-foreground mb-2">
                       Email Address
@@ -180,9 +181,8 @@ export function Contact() {
                       value={formData.email}
                       onChange={handleChange}
                       required
-                      className="w-full px-4 py-3 glass-card rounded-2xl border-0 focus:ring-2 focus:ring-blue-500/50 transition-all duration-300 placeholder:text-muted-foreground/50 hover:shadow-lg"
+                      className="w-full px-4 py-3 bg-background/80 backdrop-blur-sm border border-border rounded-2xl focus:ring-2 focus:ring-blue-500/50 transition-all duration-300 placeholder:text-muted-foreground/50 hover:shadow-lg focus:outline-none relative z-40"
                       placeholder="john@example.com"
-                      style={{ pointerEvents: 'auto', zIndex: 10 }}
                     />
                   </motion.div>
                 </div>
@@ -192,6 +192,7 @@ export function Contact() {
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: 0.3 }}
                   viewport={{ once: true }}
+                  className="relative z-30"
                 >
                   <label htmlFor="message" className="block text-sm font-medium text-muted-foreground mb-2">
                     Message
@@ -204,11 +205,10 @@ export function Contact() {
                       onChange={handleChange}
                       required
                       rows={6}
-                      className="w-full px-4 py-3 glass-card rounded-2xl border-0 focus:ring-2 focus:ring-blue-500/50 transition-all duration-300 resize-none placeholder:text-muted-foreground/50 hover:shadow-lg"
+                      className="w-full px-4 py-3 bg-background/80 backdrop-blur-sm border border-border rounded-2xl focus:ring-2 focus:ring-blue-500/50 transition-all duration-300 resize-none placeholder:text-muted-foreground/50 hover:shadow-lg focus:outline-none relative z-40"
                       placeholder="Tell me about your project, ask a question, or just say hello!"
-                      style={{ pointerEvents: 'auto', zIndex: 10 }}
                     />
-                    <div className="absolute bottom-3 right-3 text-xs text-muted-foreground/70">
+                    <div className="absolute bottom-3 right-3 text-xs text-muted-foreground/70 pointer-events-none z-50">
                       {formData.message.length}/1000
                     </div>
                   </div>
@@ -217,14 +217,13 @@ export function Contact() {
                 <motion.button
                   type="submit"
                   disabled={isSubmitting || !formData.name.trim() || !formData.email.trim() || !formData.message.trim()}
-                  className="group relative w-full gradient-border rounded-2xl px-8 py-4 font-semibold transition-all duration-300 hover:shadow-xl glow-effect disabled:opacity-50 disabled:cursor-not-allowed"
+                  className="group relative w-full gradient-border rounded-2xl px-8 py-4 font-semibold transition-all duration-300 hover:shadow-xl glow-effect disabled:opacity-50 disabled:cursor-not-allowed z-30"
                   whileHover={{ scale: (isSubmitting || !formData.name.trim() || !formData.email.trim() || !formData.message.trim()) ? 1 : 1.02 }}
                   whileTap={{ scale: (isSubmitting || !formData.name.trim() || !formData.email.trim() || !formData.message.trim()) ? 1 : 0.98 }}
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: 0.4 }}
                   viewport={{ once: true }}
-                  style={{ pointerEvents: 'auto', zIndex: 10 }}
                 >
                   <span className="flex items-center justify-center gap-2 gradient-text">
                     {isSubmitting ? (

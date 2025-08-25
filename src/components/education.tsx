@@ -220,7 +220,7 @@ export function Education() {
 
                     {/* View Certificate Link */}
                     <motion.a
-                      href="#"
+                      href={cert?.url || '#'}
                       className="inline-flex items-center gap-1 text-sm text-blue-500 hover:text-blue-600 transition-colors duration-300"
                       whileHover={{ x: 3 }}
                       transition={{ type: "spring", stiffness: 400, damping: 10 }}

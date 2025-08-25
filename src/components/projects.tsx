@@ -3,7 +3,6 @@
 import { motion } from 'framer-motion'
 import { projects } from '../lib/data'
 import { ExternalLink, Github, Star, TrendingUp } from 'lucide-react'
-import Image from 'next/image'
 
 export function Projects() {
   return (

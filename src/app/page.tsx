@@ -30,26 +30,66 @@ export default function Page() {
   useEffect(() => {
     const handleScroll = () => {
       setScrolled(window.scrollY > 50);
-      
-      // Update active section based on scroll position
-      const sections = navigation.map(nav => nav.id);
-      const current = sections.find(section => {
-        const element = section === "home" ? document.body : document.getElementById(section);
-        if (element) {
-          const rect = element.getBoundingClientRect();
-          return rect.top <= 100 && rect.bottom >= 100;
+    };
+
+    // Intersection Observer for active section detection
+    const observerOptions = {
+      root: null,
+      rootMargin: '-10% 0px -70% 0px', // Trigger when section enters top 10% and leaves at 30% from bottom
+      threshold: [0, 0.1, 0.5]
+    };
+
+    let visibleSections = new Set<string>();
+
+    const observerCallback = (entries: IntersectionObserverEntry[]) => {
+      entries.forEach((entry) => {
+        const sectionId = entry.target.id;
+        
+        if (entry.isIntersecting) {
+          visibleSections.add(sectionId);
+        } else {
+          visibleSections.delete(sectionId);
         }
-        return false;
       });
+
+      // Get the topmost visible section
+      if (visibleSections.size > 0) {
+        const sectionsArray = Array.from(visibleSections);
+        const navigationIds = navigation.map(nav => nav.id);
+        
+        // Find the first section in navigation order that's visible
+        for (const navItem of navigationIds) {
+          if (sectionsArray.includes(navItem)) {
+            setActiveSection(navItem);
+            break;
+          }
+        }
+      }
       
-      if (current) {
-        setActiveSection(current);
+      // Special case: if we're at the very top, always show home as active
+      if (window.scrollY < 100) {
+        setActiveSection('home');
       }
     };
 
+    const observer = new IntersectionObserver(observerCallback, observerOptions);
+
+    setTimeout(() => {
+      navigation.forEach(navItem => {
+        const element = document.getElementById(navItem.id);
+        if (element) {
+          observer.observe(element);
+        }
+      });
+    }, 100);
+
     window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+      observer.disconnect();
+    };
+  }, [navigation]);
 
   const handleNavClick = (href: string, id: string) => {
     setActiveSection(id);

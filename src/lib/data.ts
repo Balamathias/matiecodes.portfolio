@@ -174,28 +174,32 @@ export const certifications = [
     institution: "ALX (Holberton Schools)",
     year: "2023",
     description: "Comprehensive software engineering program covering algorithms, data structures, and system design",
-    skills: ['Linux', 'C', 'Rust', 'Datadog', 'DSA']
+    skills: ['Linux', 'C', 'Rust', 'Datadog', 'DSA'],
+    url: 'https://drive.google.com/file/d/1VqaA0ehn2HMC1xH_xzT4SIoMcfLeRX65/view?usp=sharing'
   },
   {
     title: "Django for Everybody Specialization",
     institution: "University of Michigan (Coursera)",
     year: "2022",
     description: "Complete Django web development course including database design and deployment",
-    skills: ['Django', 'Python', 'REST APIs', 'PostgreSQL']
+    skills: ['Django', 'Python', 'REST APIs', 'PostgreSQL'],
+    url: 'https://www.coursera.org/learn/django-for-everybody'
   },
   {
     title: "React Developer Certification",
     institution: "Scrimba/FreeCodeCamp",
     year: "2022",
     description: "Advanced React concepts, hooks, context API, and modern development patterns",
-    skills: ['React', 'JavaScript', 'CSS', 'APIs']
+    skills: ['React', 'JavaScript', 'CSS', 'APIs'],
+    url: 'https://scrimba.com/learn/react'
   },
   {
     title: "Python for Everybody",
     institution: "University of Michigan (Coursera)",
     year: "2021",
     description: "Python programming fundamentals and data structures",
-    skills: ['Python', 'Data Structures', 'Algorithms']
+    skills: ['Python', 'Data Structures', 'Algorithms'],
+    url: 'https://www.coursera.org/learn/python-for-everybody'
   }
 ];
 
