@@ -114,7 +114,7 @@ export default function Page() {
       <motion.nav
         className={`fixed top-0 left-0 right-0 z-40 transition-all duration-500 ${
           scrolled 
-            ? 'glass-card backdrop-blur-md border-b border-white/10' 
+            ? 'glass-card backdrop-blur-md' 
             : 'bg-transparent'
         }`}
         initial={{ y: -100 }}
