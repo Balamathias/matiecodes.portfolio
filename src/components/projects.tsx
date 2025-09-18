@@ -195,7 +195,7 @@ export function Projects() {
               Explore my complete collection of projects, experiments, and contributions on GitHub.
             </p>
             <motion.a
-              href="https://github.com/balamathias"
+              href="https://github.com/Ladalo-Daniel"
               target="_blank"
               rel="noopener noreferrer"
               className="group inline-flex items-center gap-3 gradient-border rounded-2xl px-8 py-4 text-lg font-semibold transition-all duration-300 hover:shadow-xl glow-effect"

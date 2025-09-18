@@ -1,28 +1,28 @@
 export const personalInfo = {
-  name: "Bala Mathias",
-  title: "Senior Frontend Engineer",
-  description: "I design and ship fast, accessible web & mobile apps with React, Next.js, and Django. Currently exploring Solana blockchain development.",
-  email: "matiecodes@gmail.com",
+  name: "Bala Ladalo Daniel",
+  title: "Frontend Web & Mobile Engineer",
+  description: "I design and ship fast, accessible web & mobile apps with React, Next.js, and React Native. Currently exploring iOS development with Swift/SwiftUI.",
+  email: "balaladalo@gmail.com",
   location: "Nigeria",
   availability: "Available for opportunities",
   links: {
-    github: "https://github.com/balamathias",
-    linkedin: "https://linkedin.com/in/balamathias-285b90274",
-    twitter: "https://twitter.com/matiecodes",
-    portfolio: "https://matiecodes.vercel.app",
+    github: "https://github.com/Ladalo-Daniel",
+    linkedin: "https://x.com/LadaloDaniel",
+    twitter: "https://x.com/LadaloDaniel",
+    portfolio: "https://ladalo.vercel.app",
   }
 };
 
 export const about = {
-  bio: `I'm a Senior Frontend Engineer with 5+ years of experience building modern web and mobile applications. I specialize in React, Next.js, and TypeScript, with a strong focus on user experience, performance optimization, and accessibility standards (WCAG 2.1 AA).
+  bio: `I'm a Frontend Engineer with 4+ years of experience building modern web and mobile applications. I specialize in React, Next.js, React Native, and TypeScript, with a strong focus on user experience, performance optimization, and accessibility standards (WCAG 2.1 AA).
 
-My expertise spans both frontend and full-stack development, with experience in Django/DRF APIs, real-time features using Django Channels, and modern databases like PostgreSQL and Supabase. I'm also passionate about mobile development with React Native and currently exploring blockchain development on Solana.
+My expertise spans both web and mobile frontend and full-stack development, with intermediate experience in Node.js/Express.js, real-time features using WebSockets, and modern databases like MongoDB, PostgreSQL and Supabase. I'm also passionate about native mobile development for iOS platform; currently exploring iOS development with Swift/SwiftUI.
 
 I'm product-minded, detail-oriented, and always eager to learn new technologies that can create better user experiences.`,
   communities: [
-    "Millennium Campus Network - Campus Director",
-    "The Bridge Fellowship - Member",
-    "Solana Developers - Active Community Member"
+    "Scrimba Community - Member",
+    "The Nigerian Programmers Society - Member",
+    "Apple Developers - Active Community Member"
   ]
 };
 
@@ -33,10 +33,9 @@ export const skills = {
     "Zustand", "HTML5", "CSS3", "Responsive Design", "PWA"
   ],
   mobile: [
-    "React Native", "Expo", "Mobile UI/UX", "App Store Deployment"
+    "React Native", "Expo", "Mobile UI/UX", "Swift/SwiftUI", "App Store Deployment"
   ],
   backend: [
-    "Python", "Django", "Django REST Framework", "Django Channels",
     "Node.js", "Express.js", "RESTful APIs", "WebSocket", "Real-time Apps"
   ],
   databases: [
@@ -44,109 +43,105 @@ export const skills = {
   ],
   tools: [
     "Git/GitHub", "Vercel", "Render", "Jest", "Testing Library",
-    "Figma", "Trello", "Discord", "VS Code", "Docker"
+    "Figma", "Trello", "Discord", "Jira", "Slack", "VS Code", "Android Studio", "Xcode", "Docker"
   ],
   emerging: [
-    "Solana Blockchain", "web3.js", "Rust (Basics)", "Web3 Development"
+    "iOS Development", "Swift", "Swift UI"
   ]
 };
 
 export const experience = [
-  {
-    title: "Frontend Developer",
-    company: "LawStack",
+    {
+    title: "Lead Frontend Developer",
+    company: "iSubscribe Nigeria",
+    // company: "Dailo Group Technologies Limited",
     location: "Remote",
-    period: "Sep 2024 - Present",
-    type: "Contract",
+    period: "May 2022 - Present",
+    type: "Full-time",
     achievements: [
-      "Leading frontend development for a comprehensive legal case management platform",
-      "Implementing responsive UI components with React 19 and TypeScript",
-      "Optimizing performance and reducing bundle size by 45% through code splitting"
+      "Led the development of the iSubscribe Web & Mobile App from conception to deployment (live on Play Store) for bill payments and digital services in Nigeria.",
+      "Directed a small team, ensuring on-time delivery and code quality through code reviews and documentation",
+      "Architected reusable components, integrated third-party APIs, and optimized performance for scalability.",
+      "Mentored junior developers by providing technical guidance, conducting code reviews, and fostering best practices to improve their skills and productivity."
     ]
   },
   {
-    title: "Full Stack Developer",
-    company: "Dayilo",
-    location: "Remote",
-    period: "May 2024 - Aug 2024",
-    type: "Contract",
+    title: "Frontend Web & Mobile Developer",
+    company: "HuiosPay Finance Limited",
+    location: "Hybrid/Abuja-Nigeria",
+    period: "Feb 2023 - Present",
+    type: "Full-time",
     achievements: [
-      "Built a full-stack VTU (Virtual Top-Up) platform serving 400+ users",
-      "Developed real-time transaction processing with Django Channels",
-      "Implemented secure payment integrations and user authentication"
+      "Developed and maintained Treeps Mobile App (React Native, live on Google Play and Apple App Store) enabling seamless travel booking and management.",
+      "Built and deployed Payslate Web and Payslate Payment Gateway Platforms using Next.js and React, improving payment processing efficiency. Implementing responsive UI components with React 19 and TypeScript",
+      "Collaborated with backend engineers and designers to deliver responsive, high-performance products. Optimizing performance and reducing bundle size by 45% through code splitting",
+      "Integrated APIs, optimized app speed, and implemented CI/CD pipelines for faster deployments."
     ]
   },
   {
     title: "Frontend Developer",
-    company: "Naijaschools",
-    location: "Abuja, Nigeria",
-    period: "Oct 2023 - Apr 2024",
+    company: "Classmigo Online Limited",
+    location: "Remote",
+    period: "Oct 2024 - July 2025",
     type: "Contract",
     achievements: [
-      "Reduced JavaScript shipped per route by 56% through optimization",
-      "Built responsive educational platform components with React and TypeScript",
+      "Designed and developed the Classmigo Web platform, supporting education management and online learning for primary and secondary schools in Nigeria and the UK",
+      "Delivered clean, maintainable code and collaborated with clients to align features with business needs.",
+      "Implemented state management with Redux and handled backend integrations with REST APIs.",
       "Improved Core Web Vitals scores by 40% across all pages"
     ]
   },
   {
-    title: "Full Stack Developer",
-    company: "isubscribe",
+    title: "Frontend Developer",
+    company: "SolidAck Limited",
     location: "Remote",
-    period: "Dec 2022 - Sep 2023",
-    type: "Contract",
+    period: "Jan 2023 - Feb 2025",
+    type: "Freelance",
     achievements: [
-      "Developed subscription management platform with Django and React",
-      "Implemented automated billing system processing 1000+ transactions monthly",
-      "Built responsive dashboard with real-time analytics and reporting"
+      "Developed the frontend of SolidAck, a cooperative management app, providing user-friendly interfaces for member management, loan processing, investment tracking, and savings.",
+      "Implemented dynamic forms and dashboards for efficient onboarding, loan applications, approvals, and repayment tracking with real-time updates.",
+      "Built interactive investment and savings modules to simplify data visualization and user interaction.",
+      "Collaborated with stakeholders to ensure the UI met cooperative-specific needs, prioritizing usability and accessibility."
     ]
-  }
+  },
 ];
 
 export const projects = [
   {
-    name: "Open LawStack",
-    description: "A lightweight comprehensive legal case management platform for law firms and legal professionals.",
-    image: "/projects/lawstack-open.png",
-    tech: ["React 19", "TypeScript", "Tailwind CSS", "Django", "PostgreSQL"],
-    impact: "Streamlined case management for 100+ legal professionals",
-    link: "https://open.lawstack.me",
-    github: "https://github.com/balamathias/lawstack"
-  },
-  {
     name: "isubscribe",
-    description: "Subscription management platform with automated billing and customer management.",
+    description: "One of the leading web and mobile platforms for seamless bill payments and mobile top-ups in Nigeria.",
     image: "/projects/isubscribe.png",
-    tech: ["Django", "React", "PostgreSQL", "Stripe API"],
+    tech: ["React", "Next.js", "React Native", "TypeScript", "Tailwind CSS"],
     impact: "Processing 1000+ monthly transactions with 99.9% uptime",
     link: "https://isubscribe.ng",
-    github: "https://github.com/balamathias/isubscribe"
+    github: "https://github.com/Ladalo-Daniel"
+  },
+  {
+    name: "Payslate",
+    description: "Payslate is a product of Huiospay Limited , which gives users the ability to easily access payments for services by different organizations, while making the process of auditing and account reconciliation easy.",
+    image: "/projects/lawstack-open.png",
+    tech: ["React.js", "Next.js", "TypeScript", "Tailwind CSS"],
+    impact: "Streamlined case management for 100+ legal professionals",
+    link: "https://open.lawstack.me",
+    github: "https://github.com/Ladalo-Daniel"
   },
   {
     name: "LawStack",
     description: "A comprehensive legal case management platform for law firms and legal professionals.",
     image: "/projects/lawstack-open.png",
-    tech: ["React 19", "TypeScript", "Tailwind CSS", "Django", "PostgreSQL"],
+    tech: ["React 19", "TypeScript", "Tailwind CSS"],
     impact: "Streamlined case management for 100+ legal professionals",
     link: "https://lawstack.me",
-    github: "https://github.com/balamathias/lawstack_fe"
+    github: "https://github.com/Ladalo-Daniel"
   },
   {
-    name: "Nebulus",
-    description: "Cloud storage solution with file synchronization and sharing capabilities.",
+    name: "Classmigo",
+    description: "Classmigo is an innovative online learning platform that's changing the way students learn in primary and secondary schools around the world.",
     image: "/projects/nebulus.png",
-    tech: ["Next.js", "Node.js", "MongoDB", "AWS S3"],
+    tech: ["Next.js", "TypeScript", "React Native", "Tailwind CSS"],
     impact: "5TB+ data stored and synchronized",
-    link: "https://nebulus.vercel.app",
-    github: "https://github.com/balamathias/agentic-mini-apps"
-  },
-  {
-    name: "Culinara",
-    description: "A modern recipe sharing platform with social features and meal planning.",
-    image: "/projects/culinara.png",
-    tech: ["Next.js", "TypeScript", "Supabase", "Tailwind CSS"],
-    impact: "10,000+ recipes shared by 500+ active users",
-    link: "https://culinara.vercel.app",
-    github: "https://github.com/balamathias/culinara"
+    link: "https://classmigo.com/",
+    github: "https://github.com/Ladalo-Daniel"
   },
   {
     name: "Naijaschools Portal",
@@ -158,32 +153,32 @@ export const projects = [
     github: ""
   },
   {
-    name: "Yichelo",
-    description: "Real-time chat application with file sharing and group messaging features.",
-    image: "/projects/yichelo.png",
-    tech: ["React Native", "Django Channels", "WebSocket", "PostgreSQL"],
-    impact: "1000+ active users with real-time messaging",
-    link: "https://yichelo.vercel.app",
-    github: "https://github.com/balamathias/yichelo"
+    name: "Pear Consulting",
+    description: "Pear Consulting is a premier HR consulting firm dedicated to transforming workplaces by providing expert human resources solutions.",
+    image: "/projects/pear.png",
+    tech: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
+    impact: "1000+ active users with real-time updates",
+    link: "https://pearx.africa/",
+    github: "https://github.com/Ladalo-Daniel"
   },
 ];
 
 export const certifications = [
   {
     title: "Software Engineering Program",
-    institution: "ALX (Holberton Schools)",
-    year: "2023",
-    description: "Comprehensive software engineering program covering algorithms, data structures, and system design",
-    skills: ['Linux', 'C', 'Rust', 'Datadog', 'DSA'],
-    url: 'https://drive.google.com/file/d/1VqaA0ehn2HMC1xH_xzT4SIoMcfLeRX65/view?usp=sharing'
+    institution: "ALX Africa (Holberton Schools)",
+    year: "2024",
+    description: "Comprehensive software engineering program covering frontend, backend, algorithms, data structures, and system design",
+    skills: ['Linux', 'C', 'React', "HTML", "CSS", "UI/UX", 'Datadog', 'DSA'],
+    url: 'https://drive.google.com/file/d/1pS1ziVzcw3L4E8j-W82ZiFVuf8HXpYPb/view?usp=sharing'
   },
   {
-    title: "Django for Everybody Specialization",
-    institution: "University of Michigan (Coursera)",
-    year: "2022",
-    description: "Complete Django web development course including database design and deployment",
-    skills: ['Django', 'Python', 'REST APIs', 'PostgreSQL'],
-    url: 'https://www.coursera.org/learn/django-for-everybody'
+    title: "The Ultimate React Course 2025: React, Next.js, Redux & More",
+    institution: "Udemy - By Jonas Schmedtmann.",
+    year: "2023",
+    description: "I Mastered modern React from beginner to advanced! Next.js, Context API, React Query, Redux, Tailwind, advanced patterns.",
+    skills: ['React', 'Next.js', 'Redux', 'JavaScript', 'CSS', 'Tailwind CSS'],
+    url: 'https://www.udemy.com/course/the-ultimate-react-course/learn/lecture/43783626?start=0'
   },
   {
     title: "React Developer Certification",
@@ -194,18 +189,18 @@ export const certifications = [
     url: 'https://scrimba.com/learn/react'
   },
   {
-    title: "Python for Everybody",
-    institution: "University of Michigan (Coursera)",
-    year: "2021",
-    description: "Python programming fundamentals and data structures",
-    skills: ['Python', 'Data Structures', 'Algorithms'],
-    url: 'https://www.coursera.org/learn/python-for-everybody'
+    title: "Swift/SwiftUI Programming",
+    institution: "Swift Getting Started - Swift by Sundell",
+    year: "2025",
+    description: "Swift programming fundamentals and app development",
+    skills: ['Swift', 'SwiftUI', 'Xcode'],
+    url: 'https://www.swift.org/getting-started/swiftui/'
   }
 ];
 
 export const education = {
-  degree: "Software Engineering",
-  institution: "ALX (Holberton Schools)",
-  period: "2022 - 2023",
-  description: "Intensive software engineering program with focus on full-stack web development, algorithms, and system design"
+  degree: "Bsc. Computer Science",
+  institution: "National Open University of Nigeria",
+  period: "2022 - 2026",
+  description: ""
 };

@@ -64,7 +64,7 @@ export function Skills() {
           </h2>
           <div className="w-32 h-1 mx-auto rounded-full bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500"></div>
           <p className="text-lg text-muted-foreground mt-6 max-w-2xl mx-auto">
-            A comprehensive toolkit for building modern, performant applications across web, mobile, and blockchain platforms.
+            A comprehensive toolkit for building modern, performant applications across web and mobile platforms.
           </p>
         </motion.div>
 
@@ -188,8 +188,8 @@ export function Skills() {
             </h3>
             <p className="text-lg text-muted-foreground leading-relaxed">
               Technology evolves rapidly, and so do I. I'm constantly exploring new frameworks, 
-              tools, and paradigms to stay at the forefront of web development. Currently diving deep into 
-              <span className="gradient-text font-semibold"> Solana blockchain development</span> and 
+              tools, and paradigms to stay at the forefront of web and mobile development. Currently diving deep into 
+              <span className="gradient-text font-semibold"> iOS development with Swift/SwiftUI</span> and 
               <span className="gradient-text font-semibold"> advanced React patterns</span>.
             </p>
           </div>

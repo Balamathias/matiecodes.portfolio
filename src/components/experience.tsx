@@ -184,7 +184,7 @@ export function Experience() {
             <div className="flex items-center justify-center gap-3 mb-4">
               <Users className="w-6 h-6 text-blue-500" />
               <h3 className="text-2xl font-bold gradient-text">
-                5+ Years of Impact
+                4+ Years of Impact
               </h3>
             </div>
             <p className="text-lg text-muted-foreground leading-relaxed mb-6">

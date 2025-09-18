@@ -4,6 +4,7 @@ import { motion } from 'framer-motion'
 import { ArrowDown, Download, ExternalLink, Github, Linkedin, Mail, MapPin, Twitter } from 'lucide-react'
 import Link from 'next/link'
 import { personalInfo, about } from '../lib/data'
+import Image from 'next/image'
 
 export function Hero() {
   const containerVariants = {
@@ -87,6 +88,19 @@ export function Hero() {
         >
           {/* Main heading */}
           <motion.div variants={itemVariants as any} className="space-y-4">
+            <motion.div
+              className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tight flex flex-col items-center gap-6"
+              variants={floatingVariants as any}
+              animate="floating"
+            >
+              <Image
+                src="/ladalo-profile-image.jpeg"
+                alt="Hero Image"
+                 height={200}
+                 width={200}
+                className="rounded-full object-cover h-[200px] w-[200px]"
+              />
+            </motion.div>
             <motion.h1 
               className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tight"
               variants={floatingVariants as any}
@@ -167,10 +181,10 @@ export function Hero() {
             className="flex justify-center gap-4"
           >
             {[
-              { icon: Github, href: 'https://github.com/matiecodes', label: 'GitHub' },
-              { icon: Linkedin, href: 'https://linkedin.com/in/your-profile', label: 'LinkedIn' },
-              { icon: Twitter, href: 'https://twitter.com/your-handle', label: 'Twitter' },
-              { icon: Mail, href: 'mailto:matiecodes@gmail.com', label: 'Email' },
+              { icon: Github, href: 'https://github.com/Ladalo-Daniel', label: 'GitHub' },
+              { icon: Linkedin, href: 'https://x.com/LadaloDaniel', label: 'LinkedIn' },
+              { icon: Twitter, href: 'https://x.com/LadaloDaniel', label: 'Twitter' },
+              { icon: Mail, href: 'mailto:balaladalo@gmail.com', label: 'Email' },
             ].map((social, index) => (
               <motion.div
                 key={social.label}
@@ -276,7 +290,7 @@ export function About() {
                   {[
                     { label: 'React 19 & Next.js 15', color: 'from-blue-400 to-cyan-400' },
                     { label: 'React Native Development', color: 'from-purple-400 to-pink-400' },
-                    { label: 'Solana Blockchain (web3.js)', color: 'from-green-400 to-emerald-400' },
+                    { label: 'Swift/SwiftUI (iOS Development)', color: 'from-green-400 to-emerald-400' },
                     { label: 'Performance Optimization', color: 'from-orange-400 to-red-400' },
                   ].map((item, index) => (
                     <div key={index} className="flex items-center gap-3">

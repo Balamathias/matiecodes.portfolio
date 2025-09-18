@@ -120,11 +120,11 @@ export function Contact() {
           className="text-center mb-16"
         >
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold gradient-text mb-6">
-            Let's Build Something Amazing
+            Let's Build Something Amazing Together
           </h2>
           <div className="w-32 h-1 mx-auto rounded-full bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 mb-6"></div>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            {"I'm"} always excited to discuss new opportunities, interesting projects, or just have a conversation about the latest in web development and blockchain technology.
+            {"I'm"} always excited to discuss new opportunities, interesting projects, or just have a conversation about the latest in web development and mobile technology.
           </p>
         </motion.div>
 

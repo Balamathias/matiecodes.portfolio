@@ -130,7 +130,7 @@ export default function Page() {
               whileTap={{ scale: 0.95 }}
               onClick={() => handleNavClick("#", "home")}
             >
-              BM
+              BLD
             </motion.div>
 
             {/* Desktop Menu */}

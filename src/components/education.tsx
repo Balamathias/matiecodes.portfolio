@@ -80,7 +80,7 @@ export function Education() {
 
                 {/* Achievement badges */}
                 <div className="mt-4 flex flex-wrap gap-2">
-                  {['Software Engineering', 'Full-Stack Development', 'System Design', 'Problem Solving'].map((skill, index) => (
+                  {['Computer Science', 'Software Engineering', 'Algorithm', 'System Design', 'Problem Solving'].map((skill, index) => (
                     <motion.span
                       key={skill}
                       initial={{ opacity: 0, scale: 0.8 }}
@@ -134,7 +134,7 @@ export function Education() {
             className="flex items-center gap-3 mb-8"
           >
             <BookOpen className="w-6 h-6 text-blue-500" />
-            <h3 className="text-2xl font-bold gradient-text">Professional Certifications</h3>
+            <h3 className="text-2xl font-bold gradient-text">Professional Trainings & Certifications</h3>
           </motion.div>
 
           <div className="grid md:grid-cols-2 gap-6">
@@ -270,8 +270,8 @@ export function Education() {
             
             <p className="text-lg text-muted-foreground leading-relaxed">
               Technology evolves rapidly, and I stay ahead by continuously updating my skills. 
-              Currently pursuing advanced certifications in <span className="gradient-text font-semibold">Cloud Architecture</span> and 
-              <span className="gradient-text font-semibold"> Blockchain Development</span>.
+              Currently pursuing advanced certifications in <span className="gradient-text font-semibold">Advanced Frontend Patterns</span> and 
+              <span className="gradient-text font-semibold"> iOS Development with Swift/SwiftUI</span>.
             </p>
           </div>
         </motion.div>
