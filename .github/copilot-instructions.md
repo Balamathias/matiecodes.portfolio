@@ -1,7 +1,7 @@
 You are an expert frontend architect and UI designer. Build me a **professional, minimal, and highly responsive personal portfolio website** using **Next.js 14 (App Router)**, **TypeScript**, **TailwindCSS**, and **Framer Motion**.  
 
 ### Goals
-- Showcase me as a **Senior Frontend Engineer (Frontend-leaning Full-Stack)** with 5+ years experience.
+- Showcase me as a **Senior Fullstack Engineer (Frontend-leaning Full-Stack)** with 5+ years experience.
 - Highlight my **strengths**: React (v19), Next.js, TypeScript, Tailwind, shadcn/ui, Framer Motion, React Query v5, Zustand, accessibility (WCAG 2.1 AA), Django/DRF APIs, real-time features with Django Channels, Supabase, PostgreSQL.
 - Emphasize that I am also a **mobile app developer in React Native** and currently learning **Solana blockchain development (web3.js, Rust basics)**.
 - The design must be **clean, minimal, modern**, with white space and smooth **Framer Motion animations** (fade-ins, slide-ups, staggered reveals).
@@ -9,7 +9,7 @@ You are an expert frontend architect and UI designer. Build me a **professional,
 
 ### Sections to Include
 1. **Hero Section**
-   - Headline: “Hi, I’m Bala Mathias — Senior Frontend Engineer”
+   - Headline: “Hi, I’m Bala Mathias — Senior Fullstack Engineer”
    - Subheadline: “I design and ship fast, accessible web & mobile apps with React, Next.js, and Django. Currently exploring Solana blockchain development.”
    - Call-to-action buttons: [View My Work] [Get in Touch]
 

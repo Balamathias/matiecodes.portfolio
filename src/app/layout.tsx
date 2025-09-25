@@ -14,22 +14,22 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Bala Mathias - Senior Frontend Engineer | React, Next.js, Django Developer",
-  description: "Senior Frontend Engineer with 5+ years experience in React, Next.js, TypeScript, and Django. Building fast, accessible web & mobile apps. Currently exploring Solana blockchain development.",
+  title: "Bala Mathias - Senior Fullstack Engineer | React, Next.js, Django Developer",
+  description: "Senior Fullstack Engineer with 5+ years experience in React, Next.js, TypeScript, and Django. Building fast, accessible web & mobile apps. Currently exploring Solana blockchain development.",
   keywords: ["Frontend Developer", "React Developer", "Next.js", "TypeScript", "Django", "Full Stack Developer", "Mobile Developer", "React Native", "Solana", "Blockchain"],
   authors: [{ name: "Bala Mathias" }],
   creator: "Bala Mathias",
   openGraph: {
-    title: "Bala Mathias - Senior Frontend Engineer",
-    description: "Senior Frontend Engineer specializing in React, Next.js, and Django. Building exceptional web and mobile experiences.",
+    title: "Bala Mathias - Senior Fullstack Engineer",
+    description: "Senior Fullstack Engineer specializing in React, Next.js, and Django. Building exceptional web and mobile experiences.",
     url: "https://matiecodes.dev",
     siteName: "Bala Mathias Portfolio.",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Bala Mathias - Senior Frontend Engineer",
-    description: "Senior Frontend Engineer specializing in React, Next.js, and Django.",
+    title: "Bala Mathias - Senior Fullstack Engineer",
+    description: "Senior Fullstack Engineer specializing in React, Next.js, and Django.",
     creator: "@matiecodes",
   },
   viewport: "width=device-width, initial-scale=1",

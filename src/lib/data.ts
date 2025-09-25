@@ -1,6 +1,6 @@
 export const personalInfo = {
   name: "Bala Mathias",
-  title: "Senior Frontend Engineer",
+  title: "Senior Fullstack Engineer",
   description: "I design and ship fast, accessible web & mobile apps with React, Next.js, and Django. Currently exploring Solana blockchain development.",
   email: "matiecodes@gmail.com",
   location: "Nigeria",
@@ -14,7 +14,7 @@ export const personalInfo = {
 };
 
 export const about = {
-  bio: `I'm a Senior Frontend Engineer with 5+ years of experience building modern web and mobile applications. I specialize in React, Next.js, and TypeScript, with a strong focus on user experience, performance optimization, and accessibility standards (WCAG 2.1 AA).
+  bio: `I'm a Senior Fullstack Engineer with 5+ years of experience building modern web and mobile applications. I specialize in React, Next.js, and TypeScript, with a strong focus on user experience, performance optimization, and accessibility standards (WCAG 2.1 AA).
 
 My expertise spans both frontend and full-stack development, with experience in Django/DRF APIs, real-time features using Django Channels, and modern databases like PostgreSQL and Supabase. I'm also passionate about mobile development with React Native and currently exploring blockchain development on Solana.
 
@@ -132,10 +132,10 @@ export const projects = [
   },
   {
     name: "Nebulus",
-    description: "Cloud storage solution with file synchronization and sharing capabilities.",
+    description: "A Decentralized Nostr relay filtering and aggregation app powered by AI with lightning and Solana payments.",
     image: "/projects/nebulus.png",
-    tech: ["Next.js", "Node.js", "MongoDB", "AWS S3"],
-    impact: "5TB+ data stored and synchronized",
+    tech: ["Next.js", "Node.js", "Google LLM"],
+    impact: "Filtered and Summarized 100000+ relays for individuals",
     link: "https://nebulus.vercel.app",
     github: "https://github.com/balamathias/agentic-mini-apps"
   },
@@ -145,7 +145,7 @@ export const projects = [
     image: "/projects/culinara.png",
     tech: ["Next.js", "TypeScript", "Supabase", "Tailwind CSS"],
     impact: "10,000+ recipes shared by 500+ active users",
-    link: "https://culinara.vercel.app",
+    link: "https://culinara-web.vercel.app",
     github: "https://github.com/balamathias/culinara"
   },
   {
@@ -155,7 +155,7 @@ export const projects = [
     tech: ["React", "TypeScript", "Django REST", "PostgreSQL"],
     impact: "Served 10,000+ students across Nigeria",
     link: "https://naijaschools.vercel.app",
-    github: ""
+    github: "https://github.com/balamathias/naijaschools"
   },
   {
     name: "Yichelo",
